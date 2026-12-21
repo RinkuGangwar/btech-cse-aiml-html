@@ -1,0 +1,62 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    }
+
+.id-card{
+    background-color: lch(97.18% 0.62 256.21);
+    width: 340px;
+    border: 2px solid #5c6bc0;
+    border-radius: 15px;
+    padding: 18px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    }
+
+.heading{
+    background-color: #1300bb;
+    color: #ece8e8;
+    padding: 15px 10px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    }
+
+.photo{
+    height: 135px;
+    width: 110px;
+    border: 1.5px solid #4a5568;
+    border-radius: 8px;
+    margin: 15px auto; 
+    display: flex;
+    justify-content: center;
+    }
+
+.detail-row {
+    display:flex;
+    justify-content: space-between;
+    padding: 15px 10px;
+    border-bottom: 2px solid #eeeeee;
+    font-size: 15px;
+    }
+
+.label {
+    color: #290be9;
+    font-weight:bolder;
+    }
+
+.value {
+    color: #333333;
+    font-weight: 500;
+    }
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+    font-size: 11px;
+    color: #666666;
+    font-weight: bold;     
+}
