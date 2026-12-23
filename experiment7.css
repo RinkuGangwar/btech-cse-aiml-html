@@ -1,0 +1,22 @@
+#website{
+    color: #e13409;
+
+}
+header{
+    align-items: center;
+    text-align: center;
+    background-color: #645e5e;
+    margin-bottom: 5px;
+    margin-top: 5px;
+}
+
+.nav-item{
+    margin: 5px;
+    background-color: #10b4d8;
+    margin-top: 5px;
+}
+
+.nav-item2{
+    margin: 5px;
+    background-color: #0dd71b;
+}
