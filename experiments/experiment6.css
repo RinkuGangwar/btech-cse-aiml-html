@@ -7,7 +7,7 @@
     margin: 20px auto;
     height: calc(100vh - 40px);
     position: relative;
-    border: 2px solid #2386a4;
+    border: 2px solid #18191a;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
     
 }
@@ -24,7 +24,7 @@
     width: 35%;
     height: 400px;
     margin: 20px auto;
-    border: 2px solid #2386a4;
+    border: 2px solid #0b0b0b;
 }
 .image{
     width: 200px;
